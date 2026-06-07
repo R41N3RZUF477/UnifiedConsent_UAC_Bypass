@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="UnifiedConsent_UAC_Bypass.vcxproj" Id="186c463e-b7c3-4795-b454-62826bf2ec63" />
+</Solution>
